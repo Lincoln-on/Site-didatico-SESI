@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Conversão de Temperaturas</title>
+    <link rel="stylesheet" href="interface.css">
+</head>
+<body>
+    <header>
+        <div class="center"> <strong>Conversor de Temperatura online e gratuito!</strong></div>
+        <div class="logo">
+            <img src="imagens/termometro.png" height="150px" alt="Termômetro">
+        </div>
+    </header>
+
+    <h1>Qual a escala que você deseja transferir para outra?</h1>
+
+    <div class="escalas-container">
+        <button class="escalas-item" id="celsius-button">
+            <img src="imagens/C°.png" alt="Graus Celsius">
+            <p>Graus Celsius</p>
+        </button>
+
+        <button class="escalas-item" id="fahrenheit-button">
+            <img src="imagens/F°.png" alt="Graus Fahrenheit">
+            <p>Graus Fahrenheit</p>
+        </button>
+
+        <button class="escalas-item" id="kelvin-button">
+            <img src="imagens/K.png" alt="Kelvin">
+            <p>Kelvin</p>
+        </button>
+    </div>
+
+    <div class="details-container">
+        <h2 id="select-scale-heading" style="display:none;">Para qual escala você deseja transferir?</h2>
+
+        
+        <div id="celsius-details" class="details">
+            <div class="escalas-item">
+                <img src="imagens/F°.png" alt="Graus Fahrenheit">
+                <p>Graus Fahrenheit</p>
+            </div>
+            <div class="escalas-item">
+                <img src="imagens/K.png" alt="Kelvin">
+                <p>Kelvin</p>
+            </div>
+        </div>
+
+        <div id="fahrenheit-details" class="details">
+            <div class="escalas-item">
+                <img src="imagens/C°.png" alt="Graus Celsius">
+                <p>Graus Celsius</p>
+            </div>
+            <div class="escalas-item">
+                <img src="imagens/K.png" alt="Kelvin">
+                <p>Kelvin</p>
+            </div>
+        </div>
+
+        <div id="kelvin-details" class="details">
+            <div class="escalas-item">
+                <img src="imagens/C°.png" alt="Graus Celsius">
+                <p>Graus Celsius</p>
+            </div>
+            <div class="escalas-item">
+                <img src="imagens/F°.png" alt="Graus Fahrenheit">
+                <p>Graus Fahrenheit</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="input-container" style="display:none;">
+        <input type="number" id="temperature-input" placeholder="Digite o valor da temperatura">
+        <button id="convert-button">Converter</button>
+    </div>
+
+    <script src="interface.js"></script>
+</body>
+</html>
+

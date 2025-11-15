@@ -1,0 +1,265 @@
+body {
+    font-family: 'Lato', sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+header
+{
+    align-items: center;
+    background-color: #003871;
+    height: 150px;
+    padding: 20px;
+    font-size: 30px;
+    position: relative;
+}
+
+a {
+    text-decoration: none;
+    color: #007BFF;
+    font-size: 18px;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+.escalas-container {
+display: grid;
+grid-template-columns: repeat(5, 1fr);
+gap: 12px;
+padding: 12px;
+max-width: 1000px;
+margin: 0 auto;
+margin-top: 10px;
+}
+
+.escalas-item {
+border: 2px solid black;
+padding: 16px;
+text-align: center;
+background-color: #003871;
+border-radius: 8px;
+box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+cursor: pointer;
+transition: background-color 0.3s, transform 0.3s;
+}
+
+.escalas-item:hover {
+background-color: #0d6fc5;
+transform: scale(1.05);
+}
+
+.escalas-item img {
+width: 90%;
+height: auto;
+}
+
+
+.sesi{
+
+height: 100px;
+width: 400px;
+margin-right: 50px; 
+}
+
+p{
+margin-bottom: 10px;
+color: white;
+
+}
+.texto{
+margin-bottom: 10px  ;
+color: white;
+font-size: 35px;
+}
+
+
+footer {
+    background-color: #003871;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: relative;
+    font-size: 20px;
+}
+
+
+.logotipoID {
+    position: absolute;
+    top: 530px;
+    right: 1px;
+}
+
+.logotipoID img {
+    height: 180px;
+    width: auto;
+}
+
+
+
+.logotipoSE {
+    position: absolute;
+    top: 200px;
+    left: 1px;
+}
+
+.logotipoSE img {
+    height: 180px;
+    width: auto;
+}
+
+
+
+button{
+
+    position: absolute;
+    top: 200px;
+    right: 10px;
+}
+
+button img{
+
+    height: 50px;
+    width: auto;
+}
+
+.custom-alert {
+background-color: rgb(11, 130, 170);
+color: white;
+padding: 20px;
+border-radius: 8px;
+font-size: 18px; /* Aumentando a fonte */
+position: fixed;
+top: 180px; /* Logo abaixo do header */
+left: 50%;
+transform: translateX(-50%);
+z-index: 1000;
+display: none;
+width: 30%; /* Centralizando e ajustando largura */
+text-align: center;
+}
+
+
+@media only screen and (max-width:768px){
+
+    body {
+        font-family: 'Lato', sans-serif;
+        text-align: center;
+        margin: 0;
+        padding: 0;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+        overflow-x: hidden;
+    }
+
+    header
+{
+    align-items: center;
+    background-color: #003871;
+    height: 150px;
+    padding: 20px;
+    font-size: 30px;
+    position: relative;
+    max-width: 100%;
+}
+
+
+
+    .escalas-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        padding: 12px;
+        max-width: 300px;
+        margin: 0 auto;
+        margin-top: 10px;
+        }
+        
+        .escalas-item {
+        border: 2px solid black;
+        padding: 12px;
+        text-align: center;
+        background-color: #003871;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        cursor: pointer;
+        transition: background-color 0.3s, transform 0.3s;
+        }
+        
+        .escalas-item:hover {
+        background-color: #0d6fc5;
+        transform: scale(1.05);
+        }
+        
+        .escalas-item img {
+        width: 70%;
+        height: auto;
+        }
+
+        button{
+
+            position: absolute;
+            top: 140px;
+            right: 10px;
+        }
+        
+        button img{
+        
+            height: 30px;
+            width: auto;
+        }
+
+
+        footer {
+            background-color: #003871;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            position: relative;
+            font-size: 10px;
+        }
+
+        .logotipoID {
+            position: absolute;
+            top: 1050px;
+            right: 0px;
+        }
+        
+        .logotipoID img {
+            height: 85px;
+            width: auto;
+        }
+        
+        
+        
+        .logotipoSE {
+            position: absolute;
+            top: 180px;
+            left: -15px;
+        }
+        
+        .logotipoSE img {
+            height: 85px;
+            width: auto;
+        }
+
+
+        .sesi{
+
+            height: 100px;
+            width: 270px;
+            margin-right: 50px;
+            }
+
+            .texto{
+                margin-bottom: 10px  ;
+                color: white;
+                font-size: 28px;
+                }
+
+
+}
